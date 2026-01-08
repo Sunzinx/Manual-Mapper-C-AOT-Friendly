@@ -1,0 +1,1 @@
+# Manual-Mapper-C-AOT-Friendly
